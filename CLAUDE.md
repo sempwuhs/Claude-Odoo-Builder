@@ -25,8 +25,8 @@ workflows/  # Markdown SOPs
 
 ## Project: 19prince
 
-- **Server:** https://19prince-staging-30854879.dev.odoo.com
-- **DB:** 19prince-staging-30854879
+- **Server:** <set in .env: ODOO_URL>
+- **DB:** <set in .env: ODOO_DB>
 - **Brand colors:** TBD
 - **Brand fonts:** TBD
 - **Design direction:** TBD
