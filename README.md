@@ -1,5 +1,34 @@
 # Claude Odoo Builder
 
+Turn Claude Code into an Odoo website builder
+
+## Table of contents
+
+- [What's Included](#whats-included)
+- [Skills](#skills)
+- [Tools (Python scripts)](#tools-python-scripts)
+- [Workflows (Markdown SOPs)](#workflows-markdown-sops)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [After Setup](#after-setup)
+- [Add your password](#add-your-password)
+- [Verify the connection](#verify-the-connection)
+- [Check the website editor](#check-the-website-editor)
+- [What You Can Do](#what-you-can-do)
+- [Design and build pages](#design-and-build-pages)
+- [Style with CSS](#style-with-css)
+- [Manage pages](#manage-pages)
+- [Fix visual issues from screenshots](#fix-visual-issues-from-screenshots)
+- [Create email mailings](#create-email-mailings)
+- [Build and deploy surveys](#build-and-deploy-surveys)
+- [Build a module](#build-a-module)
+- [Migrate staging to production](#migrate-staging-to-production)
+- [Project Structure](#project-structure)
+- [Tips](#tips)
+
+---
+
 Turn [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) into an Odoo website builder. One command scaffolds a complete project with tools, workflows, and configuration for designing, building, and deploying pages on your Odoo website.
 
 # Disclaimer
@@ -180,6 +209,10 @@ my-website/
 
 ---
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
